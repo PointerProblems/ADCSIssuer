@@ -1,0 +1,12 @@
+F:\Data\Source\Repos\ADCSIssuer\CmcSigner\obj\Release\net7.0\CmcSigner.csproj.AssemblyReference.cache
+F:\Data\Source\Repos\ADCSIssuer\CmcSigner\obj\Release\net7.0\CmcSigner.GeneratedMSBuildEditorConfig.editorconfig
+F:\Data\Source\Repos\ADCSIssuer\CmcSigner\obj\Release\net7.0\CmcSigner.AssemblyInfoInputs.cache
+F:\Data\Source\Repos\ADCSIssuer\CmcSigner\obj\Release\net7.0\CmcSigner.AssemblyInfo.cs
+F:\Data\Source\Repos\ADCSIssuer\CmcSigner\obj\Release\net7.0\CmcSigner.csproj.CoreCompileInputs.cache
+F:\Data\Source\Repos\ADCSIssuer\CmcSigner\bin\Release\net7.0\CmcSigner.deps.json
+F:\Data\Source\Repos\ADCSIssuer\CmcSigner\bin\Release\net7.0\CmcSigner.dll
+F:\Data\Source\Repos\ADCSIssuer\CmcSigner\bin\Release\net7.0\CmcSigner.pdb
+F:\Data\Source\Repos\ADCSIssuer\CmcSigner\obj\Release\net7.0\CmcSigner.dll
+F:\Data\Source\Repos\ADCSIssuer\CmcSigner\obj\Release\net7.0\refint\CmcSigner.dll
+F:\Data\Source\Repos\ADCSIssuer\CmcSigner\obj\Release\net7.0\CmcSigner.pdb
+F:\Data\Source\Repos\ADCSIssuer\CmcSigner\obj\Release\net7.0\ref\CmcSigner.dll

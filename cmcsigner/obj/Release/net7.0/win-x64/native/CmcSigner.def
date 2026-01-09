@@ -1,0 +1,4 @@
+EXPORTS
+   CreateSignedCmcFromPkcs10_Native
+   GetLastNativeError
+   GetLastNativeOutputLength

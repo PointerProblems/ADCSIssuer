@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "dgSpecHash": "KL1nIWeKo9E=",
+  "success": true,
+  "projectFilePath": "F:\\Data\\Source\\Repos\\ADCSIssuer\\cmcsigner\\CmcSigner.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\shane\\.nuget\\packages\\system.formats.asn1\\7.0.0\\system.formats.asn1.7.0.0.nupkg.sha512",
+    "C:\\Users\\shane\\.nuget\\packages\\system.security.cryptography.pkcs\\7.0.0\\system.security.cryptography.pkcs.7.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'System.Formats.Asn1' 7.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-447r-wph3-92pm",
+      "projectPath": "F:\\Data\\Source\\Repos\\ADCSIssuer\\cmcsigner\\CmcSigner.csproj",
+      "warningLevel": 1,
+      "filePath": "F:\\Data\\Source\\Repos\\ADCSIssuer\\cmcsigner\\CmcSigner.csproj",
+      "libraryId": "System.Formats.Asn1",
+      "targetGraphs": [
+        "net7.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'System.Security.Cryptography.Pkcs' 7.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-555c-2p6r-68mm",
+      "projectPath": "F:\\Data\\Source\\Repos\\ADCSIssuer\\cmcsigner\\CmcSigner.csproj",
+      "warningLevel": 1,
+      "filePath": "F:\\Data\\Source\\Repos\\ADCSIssuer\\cmcsigner\\CmcSigner.csproj",
+      "libraryId": "System.Security.Cryptography.Pkcs",
+      "targetGraphs": [
+        "net7.0"
+      ]
+    }
+  ]
+}

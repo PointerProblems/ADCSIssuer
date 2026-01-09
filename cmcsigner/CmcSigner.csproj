@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <!-- NativeAOT: when publishing, pass /p:PublishAot=true /p:RuntimeIdentifier=win-x64 (or linux-x64) -->
+    <!-- Example publish command (Windows x64):
+         dotnet publish -c Release -r win-x64 /p:PublishAot=true /p:SelfContained=true /p:PublishSingleFile=false
+         The produced native library will be under: bin\Release\net7.0\win-x64\publish
+    -->
+    <PublishAot Condition=" '$(PublishAot)' == ''">false</PublishAot>
+    <SelfContained Condition=" '$(SelfContained)' == ''">false</SelfContained>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="7.0.0" />
+    <PackageReference Include="System.Formats.Asn1" Version="7.0.0" />
+    <!-- Optionally add BouncyCastle if needed for complex ASN.1 operations -->
+    <!-- <PackageReference Include="BouncyCastle.NetCore" Version="1.9.0" /> -->
+  </ItemGroup>
+
+</Project>
